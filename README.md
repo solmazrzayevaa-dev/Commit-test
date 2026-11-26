@@ -1,1 +1,2 @@
-# Commit-test Salam, bu mənim əsas və düzgün işləyən dizayn mətnimdir.
+Hər şey qarışdı, köhnə mətni sildim və səhv etdim!
+
